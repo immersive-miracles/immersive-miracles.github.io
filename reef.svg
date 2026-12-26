@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460">
+<defs>
+<radialGradient id="sea" cx=".62" cy=".08" r=".92"><stop stop-color="#30bcb6"/><stop offset=".55" stop-color="#09607b"/><stop offset="1" stop-color="#092b43"/></radialGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffdc87"/><stop offset="1" stop-color="#ff754d"/></linearGradient>
+<clipPath id="window"><rect x="14" y="6" width="540" height="448" rx="150"/></clipPath>
+<g id="fish"><path d="M0 0Q35-29 75 0Q35 29 0 0M64 0L91-15Q86 0 91 15Z"/></g>
+<path id="fan" d="M0 0Q10-50-8-118M3-40Q-32-53-37-87M-22-57L-19-84M1-60Q26-73 26-109M18-80L44-95M-4-95L-24-115M1-26Q38-36 47-66" stroke-linecap="round" fill="none" stroke-width="9"/>
+</defs>
+<g clip-path="url(#window)">
+<path fill="url(#sea)" d="M0 0H560V460H0Z"/>
+<path fill="#d2fff5" opacity=".09" d="M279 0H341L68 398ZM365 0H389L148 437ZM444 0H531L254 444Z"/>
+<g fill="#9beae2" opacity=".7"><use href="#fish" transform="translate(135 99) scale(.5)"/><use href="#fish" transform="translate(193 77) scale(.32)"/><use href="#fish" transform="translate(207 114) scale(.42)"/><use href="#fish" transform="translate(89 129) scale(.28)"/><use href="#fish" transform="translate(421 82) scale(.44)"/></g>
+<path fill="#083950" d="M0 262Q92 280 150 377T440 337L564 240V470H0Z"/>
+<g stroke="#168890"><use href="#fan" transform="translate(92 394) scale(1.3)"/><use href="#fan" transform="translate(516 359) scale(1.25)"/></g>
+<g transform="translate(135 232) rotate(-8)">
+<path fill="url(#sun)" d="M114-45Q149-100 216-76L182-42M112 44L162 97Q199 100 180 38M202 5Q272-17 312-74Q292-5 314 75Q270 27 202 5"/>
+<path fill="#ffb448" d="M0 0Q91-119 236 0Q116 119 0 0"/>
+<path fill="#092338" d="M42-34Q59 7 42 32L67 45Q84 6 68-47ZM108-58Q136 0 107 52L139 48Q168 3 141-53ZM181-36Q199 0 181 33L204 19Q214 0 205-21Z"/>
+<path fill="#fff1ce" d="M52-40Q70 0 52 38L59 41Q77 0 59-44ZM119-58Q149 0 118 52L130 50Q159 1 131-55Z"/>
+<path fill="#ff824a" d="M84 12Q118-4 148 26Q107 47 84 12"/>
+<circle cx="27" cy="-4" r="10" fill="#fff4d8"/><circle cx="26" cy="-4" r="6" fill="#061925"/>
+</g>
+<g fill="none" stroke="#99ebea" opacity=".65" stroke-width="2"><circle cx="114" cy="215" r="5"/><circle cx="101" cy="188" r="9"/><circle cx="118" cy="162" r="4"/></g>
+<use href="#fan" stroke="#ff8566" transform="translate(431 445) scale(1.25)"/><use href="#fan" stroke="#58cdbb" transform="translate(174 443) scale(.86)"/>
+<path fill="#051f31" d="M0 332Q136 367 267 432Q357 405 390 415Q509 327 570 337V480H0Z"/>
+</g></svg>
